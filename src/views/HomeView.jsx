@@ -141,7 +141,7 @@ export const HomeView = ({ navigate }) => {
       </div>
 
       {/* FEATURES PROMO BANNER */}
-      <div className="glass-card" style={{
+      <div className="glass-card feature-banner" style={{
         marginTop: '80px',
         padding: '50px',
         background: 'linear-gradient(135deg, rgba(0, 229, 255, 0.05), rgba(176, 38, 255, 0.08))',

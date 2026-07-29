@@ -48,7 +48,7 @@ export const ShopView = ({ initialCat = 'all', navigate, openCompareModal }) => 
       </div>
 
       {/* CONTROLS BAR */}
-      <div style={{
+      <div className="shop-controls-bar" style={{
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
@@ -115,7 +115,7 @@ export const ShopView = ({ initialCat = 'all', navigate, openCompareModal }) => 
 
       {/* PRODUCTS GRID */}
       {filteredProducts.length === 0 ? (
-        <div className="glass-card" style={{ padding: '60px', textAlign: 'center' }}>
+        <div className="glass-card shop-empty-state" style={{ padding: '60px', textAlign: 'center' }}>
           <h3 style={{ color: '#fff', fontSize: '1.5rem', marginBottom: '12px' }}>NO GEAR MATCHED YOUR SEARCH</h3>
           <p style={{ color: 'var(--text-muted)', marginBottom: '24px' }}>Try searching for a different term or clear filters.</p>
           <button onClick={() => { setSelectedCat('all'); setSearchQuery(''); }} className="btn btn-primary">

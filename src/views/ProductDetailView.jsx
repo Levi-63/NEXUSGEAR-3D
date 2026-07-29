@@ -201,7 +201,7 @@ export const ProductDetailView = ({ productId, navigate }) => {
                     {switchType.toUpperCase()} SWITCHES
                   </span>
                 </div>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                <div className="switch-options-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
                   <button onClick={() => setSwitchType('red')} className={`v-btn ${switchType === 'red' ? 'active' : ''}`} style={{ justifyContent: 'flex-start', padding: '10px' }}>
                     <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff003c', display: 'inline-block' }} />
                     Red (Linear 45g)
@@ -285,7 +285,7 @@ export const ProductDetailView = ({ productId, navigate }) => {
                   <span>Audio Sound Profile</span>
                   <span style={{ color: 'var(--accent-cyan)', fontWeight: 700 }}>DSP EQ TUNING</span>
                 </div>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                <div className="switch-options-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
                   <button onClick={() => setAudioProfile('spatial')} className={`v-btn ${audioProfile === 'spatial' ? 'active' : ''}`} style={{ justifyContent: 'flex-start', padding: '10px', fontSize: '0.85rem' }}>
                     <Volume2 size={16} /> 360° Spatial Surround
                   </button>
